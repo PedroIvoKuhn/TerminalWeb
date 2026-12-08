@@ -165,7 +165,7 @@ async function createClusterResources(clusterInfo) {
                         },
                         limits: {
                             cpu: '1000m',
-                            memory: '1536Mi'
+                            memory: '2560Mi'
                         }
                     },
                     volumeMounts: [
